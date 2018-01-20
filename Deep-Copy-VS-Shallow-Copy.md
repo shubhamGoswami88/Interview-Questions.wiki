@@ -6,7 +6,9 @@ Both shallow copy and deep copy are related to this cloning process. The default
 
 
 Class Course
+
 {
+
 	String subject1;
 
 	String subject2;
