@@ -1,4 +1,4 @@
-**Different types of java.lang.OutOfMemoryError**
+# **Different types of java.lang.OutOfMemoryError**
 
 1. **Exception in thread: java.lang.OutOfMemoryError: Java heap space**
 2. **Exception in thread: java.lang.OutOfMemoryError: GC Overhead limit exceeded**
@@ -22,7 +22,7 @@ Now, let’s discuss all of them in detail
 **Old Generation (Tenured)**
 Permanent Generation.
 
-**Scenarios where OutOfMemoryError may be thrown**
+# **Scenarios where OutOfMemoryError may be thrown**
 Usually, whenever there is insufficient space to allocate an object in the Java heap OutOfMemoryError is thrown.
 
 
@@ -36,4 +36,31 @@ OutOfMemoryError may also be thrown when an excessive amount of time is being by
 
 
 OutOfMemoryError exception can also be thrown by native library code when a native allocation cannot be satisfied (Example - if swap space is low)
+
+# How to solve Exception in thread thread_name java.lang.OutOfMemoryError - Java heap space in java?
+You may need to increase the heap size using -Xms and -Xmx jvm parameters as a solution to this issue.
+
+
+2.1) What is -Xms JVM parameter in java?
+-Xms : Xms is minimum heap size which is allocated at initialization of JVM in java. 
+
+
+Examples of using -Xms VM (JVM) option in java >
+
+
+Example1 of using -Xms VM (JVM) option in java >
+java -Xms512m MyJavaProgram 
+It will set the minimum heap size of JVM to 512 megabytes.
+
+
+2.2) What is -Xmx JVM parameter in java?
+-Xmx : Xmx is the maximum heap size that JVM can use. 
+
+
+Examples of using -Xmx VM option in java >
+
+
+Example1 of using -Xmx VM (JVM) option in java >
+java -Xmx512m MyJavaProgram 
+It will set the maximum heap size of JVM to 512 megabytes.
 
