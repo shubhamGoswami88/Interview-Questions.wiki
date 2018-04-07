@@ -60,3 +60,20 @@ Major garbage collections should be minimized for responsive applications becaus
 
 Selection of appropriate garbage collector for the old generation space affects the length of the “Stop the World” event for a major garbage collection.  
 
+# #  Permanent Generation or (Permgen) - (full garbage collection occurs in permanent generation in java)
+
+
+Permanent generation Space contains metadata required by JVM to describe the classes and methods used in the application.
+
+
+The permanent generation is included in a full garbage collection in java.
+
+
+The permanent generation space is populated at runtime by JVM based on classes in use in the application. 
+
+
+The permanent generation space also contains Java SE library classes and methods in java.
+
+
+JVM garbage collects those classes when classes are no longer required and space may be needed for other classes in java.
+
